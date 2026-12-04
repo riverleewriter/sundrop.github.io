@@ -1,5 +1,6 @@
 {
-  "past": [
+  "tickets": "https://SUNDROP.bloomtickets.ca/hostinfo/2555",
+  "shows": [
     {
       "title": "Cinnamon & Strings",
       "date": "2026-11-29",
@@ -28,7 +29,5 @@
       "lineup": "River Lee, Sanhauá en Duo, Joanna & Friends",
       "price": "PWYC $5–$15"
     }
-  ],
-  "upcoming": [],
-  "tickets": "https://SUNDROP.bloomtickets.ca/hostinfo/2555"
+  ]
 }
