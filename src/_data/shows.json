@@ -2,6 +2,25 @@
   "tickets": "https://SUNDROP.bloomtickets.ca/hostinfo/2555",
   "shows": [
     {
+      "title": "Le Rythme Divin",
+      "date": "2027-01-31",
+      "venue": "Turbo Haüs",
+      "img": "/img/poster-5634-sm.jpg",
+      "url": "https://SUNDROP.bloomtickets.ca/event/5634",
+      "lineup": "Andréanne Simard, Tiffany P., Flona & the Kimians",
+      "price": "$15 adv, $20 door",
+      "host": "Echo Soul Productions"
+    },
+    {
+      "title": "The Wolf Moon Extravaganza",
+      "date": "2027-01-22",
+      "venue": "Bar L'Hémisphère Gauche",
+      "img": "/img/poster-5797-sm.jpg",
+      "url": "https://SUNDROP.bloomtickets.ca/event/5797",
+      "lineup": "Abraxia, The Pudding Chômeur, Double Dog Dare, Cicada",
+      "price": "PWYC $10–$15"
+    },
+    {
       "title": "Cinnamon & Strings",
       "date": "2026-11-29",
       "venue": "La Feuille Verte Cafe",
